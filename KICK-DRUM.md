@@ -129,3 +129,16 @@ TL072 (dual op amp) x2
 
 ![PCB](https://github.com/user-attachments/assets/64399e94-4e84-4b4b-97b4-6047894197ba)
 
+## **TAPA DISEINUA**
+
+---
+
+📸 Argazki honetan proiektuaren TAPAREN diseinu finala ikus daiteke! 🎛🔧
+
+🔹 Diseinu osoa: Azken bertsioa, muntaketarako prest.
+🔹 Zulo bakoitza eta haien izenak: Erabiltzaileak behar bezala identifikatzeko.
+🔹 Neurriak: Erabilitako dimentsio guztiak argi eta zehaztasunez ikus daitezke.
+
+👉 Tapa honen diseinua/neurriak gure proiektua muntatzeko erabili ditugu, zure tapa egiteko seguraski beste neurri jarri beharko dituzu 🚀🥁
+
+![image](https://github.com/user-attachments/assets/e5b884eb-ff69-43ce-9adb-31946b6e5af1)
