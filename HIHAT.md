@@ -25,12 +25,12 @@ Erica Synths Hi-Hat moduluak sintesi modularrean hi-hat elektronikoak sortzeko d
 
 👉 Proiektua muntatzeko unean, eskuliburu hau zure aliatu onena izango da! 🚀🥁
 
-**ZE MATERIALA BEHAR DUGU?**
+## **ZE MATERIALA BEHAR DUGU?**
 
 ---
 🔧*ERRESISTENTZIEN BALIOAK / KANTITATEA*
 
-<img src="https://www.repsol.es/content/dam/images-ecommerce/particulares/asesoramiento/imagenes-contenido/contenido-post-resistencia-electrica.jpg" alt="HI-HAT" width="200">
+
 
 1M x1
 
@@ -115,3 +115,19 @@ BC548/547 (NPN) x4
 TL072 (dual op amp) x2
 
 40106 (trigger inverter) x1
+
+## **PROTEUS DISEINUA**
+
+---
+📸 Argazki horretan proiektuaren eskema finala ikus daiteke! 🎛🔧
+
+🔹 Diseinu osoa: Zirkuituaren antolaketa eta konexio guztiak argi eta garbi ikusgai.
+
+🔹 Osagai guztiak: Erabili beharreko elementu guztiak identifikatzeko aukera.
+
+🔹 Eraikuntza-gida bisuala: Zure proiektua muntatzerakoan orientatzeko lagungarria.
+
+👉 Muntaketa prozesuan zehar, eskema hau zure erreferentzia nagusia izango da! 🚀🥁
+
+
+![PROTEUS ESQUEMA# ](https://github.com/user-attachments/assets/efc42a8c-e0e5-4a2a-af5c-336e8d15ce6f)
