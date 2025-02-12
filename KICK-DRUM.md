@@ -1,6 +1,8 @@
 
 
-**INFORMAZIO BALIABIDEAK**
+## **INFORMAZIO BALIABIDEAK**
+
+---
 
 👉 [Bideo honekin](https://www.youtube.com/watch?v=yz37Yz315eU), Erica Synths Hi-Hat prototipoa muntatzen eta ulertzen hasteko gida pausoz pauso izango duzu! 🎛🔧
 
@@ -21,7 +23,9 @@
 
 👉 Proiektua muntatzeko unean, eskuliburu hau zure aliatu onena izango da! 🚀🥁
 
-**ZE MATERIALA BEHAR DUGU?**
+## **ZE MATERIALA BEHAR DUGU?**
+
+---
 
 🔧ERRESISTENTZIEN BALIOAK / KANTITATEA
 
@@ -109,7 +113,7 @@ TL072 (dual op amp) x2
 
 ![PROTEUS ESKEMA](https://github.com/user-attachments/assets/153ada23-66be-47f6-a8a9-15e3063845dd)
 
-## **TAPA DISEINUA**
+## **PCB DISEINUA**
 
 ---
 
