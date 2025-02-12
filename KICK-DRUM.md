@@ -93,7 +93,7 @@ BC548/547 (NPN) x3
 
 TL072 (dual op amp) x2
 
-## **PROTEUS DISEINUA**
+## **ESKEMA DISEINUA**
 
 ---
 
@@ -108,3 +108,20 @@ TL072 (dual op amp) x2
 👉 Muntaketa prozesuan zehar, eskema hau zure erreferentzia nagusia izango da! 🚀🥁
 
 ![PROTEUS ESKEMA](https://github.com/user-attachments/assets/153ada23-66be-47f6-a8a9-15e3063845dd)
+
+## **ESKEMA DISEINUA**
+
+---
+
+📸 Argazki honetan PCB layout-a ikus dezakezu, hau da, proiektuaren diseinu finala! 🎛🔧
+
+🔹 Diseinu osoa: Zirkuituaren azken bertsioa, prest fabrikatzeko.
+
+🔹 Osagai guztiak eta haien paketeak: Erabili beharreko elementuak eta haien kokapena argi ikus daitezke.
+
+🔹 Pistak eta konexioak: Seinale eta elikadura-bide guztiak nola konektatzen diren erakusten du.
+
+👉 PCB layout hau funtsezkoa izango da muntaketa prozesuan, zure proiektua zuzen eta garbi fabrikatzeko! 🚀🎶
+
+![PCB](https://github.com/user-attachments/assets/64399e94-4e84-4b4b-97b4-6047894197ba)
+
