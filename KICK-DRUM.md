@@ -1,4 +1,4 @@
-https://imgur.com/a/jjZvSRk
+
 
 **INFORMAZIO BALIABIDEAK**
 
@@ -92,3 +92,19 @@ BC548/547 (NPN) x3
 🛠️ TXIPEN REF. / KANTITATEA
 
 TL072 (dual op amp) x2
+
+## **PROTEUS DISEINUA**
+
+---
+
+📸 Argazki horretan proiektuaren eskema finala ikus daiteke! 🎛🔧
+
+🔹 Diseinu osoa: Zirkuituaren antolaketa eta konexio guztiak argi eta garbi ikusgai.
+
+🔹 Osagai guztiak: Erabili beharreko elementu guztiak identifikatzeko aukera.
+
+🔹 Eraikuntza-gida bisuala: Zure proiektua muntatzerakoan orientatzeko lagungarria.
+
+👉 Muntaketa prozesuan zehar, eskema hau zure erreferentzia nagusia izango da! 🚀🥁
+
+![PROTEUS ESKEMA](https://github.com/user-attachments/assets/153ada23-66be-47f6-a8a9-15e3063845dd)
