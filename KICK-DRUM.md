@@ -109,7 +109,7 @@ TL072 (dual op amp) x2
 
 ![PROTEUS ESKEMA](https://github.com/user-attachments/assets/153ada23-66be-47f6-a8a9-15e3063845dd)
 
-## **ESKEMA DISEINUA**
+## **TAPA DISEINUA**
 
 ---
 
