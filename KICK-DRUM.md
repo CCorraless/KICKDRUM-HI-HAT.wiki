@@ -1,4 +1,9 @@
+# **Kick Drum  – Proiektuaren GUIDA 🎛️🔊**
 
+
+Erica Synths Kick Drum sintesi digital aurreratuaren bidez funtzionatzen du, eta horri esker, bonbo soinu mota ugari sor ditzake. Bere soinua pitch, decay etc.. parametro nagusien manipulazioaren bidez moldatzen da,
+
+<img src="https://nightlife-electronics.com/cdn/shop/files/EDUDIYKickDrums_900x.jpg?v=1692643542" alt="KICK DRUM" width="270">
 
 ## **INFORMAZIO BALIABIDEAK**
 
