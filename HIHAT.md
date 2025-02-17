@@ -4,7 +4,7 @@ Erica Synths Hi-Hat moduluak sintesi modularrean hi-hat elektronikoak sortzeko d
 
 <img src="https://nightlife-electronics.com/cdn/shop/files/EricaSynthsEDUDIYHiHat_540x.jpg?v=1704398624" alt="HI-HAT" width="300">
 
-**INFORMAZIO BALIABIDEAK**
+## **INFORMAZIO BALIABIDEAK**
 
 👉 [Bideo honekin](https://www.youtube.com/watch?v=zbBY7JL9nnQ&t=123s), Erica Synths Hi-Hat prototipoa muntatzen eta ulertzen hasteko gida pausoz pauso izango duzu! 🎛🔧
 
@@ -131,3 +131,31 @@ TL072 (dual op amp) x2
 
 
 ![PROTEUS ESQUEMA# ](https://github.com/user-attachments/assets/efc42a8c-e0e5-4a2a-af5c-336e8d15ce6f)
+
+## **PCB DISEINUA**
+
+---
+
+📸 Argazki honetan PCB layout-a ikus dezakezu, hau da, proiektuaren diseinu finala! 🎛🔧
+
+🔹 Diseinu osoa: Zirkuituaren azken bertsioa, prest fabrikatzeko.
+
+🔹 Osagai guztiak eta haien paketeak: Erabili beharreko elementuak eta haien kokapena argi ikus daitezke.
+
+🔹 Pistak eta konexioak: Seinale eta elikadura-bide guztiak nola konektatzen diren erakusten du.
+
+👉 PCB layout hau funtsezkoa izango da muntaketa prozesuan, zure proiektua zuzen eta garbi fabrikatzeko! 🚀🎶
+
+![image](https://github.com/user-attachments/assets/e11e0b92-c203-486c-957d-b529ef684295)
+
+## **TAPA DISEINUA**
+
+---
+
+📸 Argazki honetan proiektuaren TAPAREN diseinu finala ikus daiteke! 🎛🔧
+
+🔹 Diseinu osoa: Azken bertsioa, muntaketarako prest.
+🔹 Zulo bakoitza eta haien izenak: Erabiltzaileak behar bezala identifikatzeko.
+🔹 Neurriak: Erabilitako dimentsio guztiak argi eta zehaztasunez ikus daitezke.
+
+👉 Tapa honen diseinua/neurriak gure proiektua muntatzeko erabili ditugu, zure tapa egiteko seguraski beste neurri jarri beharko dituzu 🚀🥁
