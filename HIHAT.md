@@ -159,3 +159,5 @@ TL072 (dual op amp) x2
 🔹 Neurriak: Erabilitako dimentsio guztiak argi eta zehaztasunez ikus daitezke.
 
 👉 Tapa honen diseinua/neurriak gure proiektua muntatzeko erabili ditugu, zure tapa egiteko seguraski beste neurri jarri beharko dituzu 🚀🥁
+
+![image](https://github.com/user-attachments/assets/00dda993-3076-4971-a114-09b6e93cd8e3)
