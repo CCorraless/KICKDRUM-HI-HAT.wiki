@@ -141,7 +141,9 @@ TL072 (dual op amp) x2
 📸 Argazki honetan proiektuaren TAPAREN diseinu finala ikus daiteke! 🎛🔧
 
 🔹 Diseinu osoa: Azken bertsioa, muntaketarako prest.
+
 🔹 Zulo bakoitza eta haien izenak: Erabiltzaileak behar bezala identifikatzeko.
+
 🔹 Neurriak: Erabilitako dimentsio guztiak argi eta zehaztasunez ikus daitezke.
 
 👉 Tapa honen diseinua/neurriak gure proiektua muntatzeko erabili ditugu, zure tapa egiteko seguraski beste neurri jarri beharko dituzu 🚀🥁
